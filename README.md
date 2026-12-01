@@ -3,7 +3,7 @@
 #### Learning by doing 
 I am interested in art and code
 
-Skills: Javascript / HTML5 / CSS3 / Shell / Git / Markdown / Gimp / Fedora
+Skills: Javascript / HTML5 / CSS3 / Shell / Git / [<img src='https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white' alt='Markdown'>](https://markdown.org/) / Gimp / Fedora
 
 🌱 Constant learning mode 
 
